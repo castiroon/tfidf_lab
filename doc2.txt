@@ -1,0 +1,3 @@
+Data science combines statistics and computer science.
+Data analysis helps in decision making.
+Machine learning is used in data science.

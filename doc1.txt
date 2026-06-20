@@ -1,0 +1,3 @@
+Machine learning is a subset of artificial intelligence.
+Machine learning algorithms build a model based on sample data.
+The model learns from data and makes predictions.

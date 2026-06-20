@@ -1,0 +1,3 @@
+Artificial intelligence and machine learning are transforming technology.
+Deep learning is a branch of machine learning.
+Neural networks are used in deep learning.
